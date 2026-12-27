@@ -1,4 +1,4 @@
-package main
+package dog
 
 func SingleBrak() string {
 	return "Woof Woof"
